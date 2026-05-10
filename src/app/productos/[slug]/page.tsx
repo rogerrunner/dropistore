@@ -9,6 +9,8 @@ import StockBadge from '@/components/ui/StockBadge'
 import UrgencyBadge from '@/components/ui/UrgencyBadge'
 import TrustBadges from '@/components/ui/TrustBadges'
 import ProductGrid from '@/components/ProductGrid'
+import ProductReviews from '@/components/ProductReviews'
+import StickyBuyBar from '@/components/StickyBuyBar'
 import { formatCOP, discountPct } from '@/lib/utils'
 import type { Product } from '@/types/product'
 
@@ -275,7 +277,7 @@ export default async function ProductPage({
             </div>
 
             {product.stock > 0 && (
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-3" data-main-buy-button>
                 {/* Primary CTA: WhatsApp */}
                 <BuyButton product={product} className="w-full" />
                 {/* Secondary CTA: Wompi */}
@@ -366,20 +368,16 @@ export default async function ProductPage({
           </div>
         </section>
 
+        {/* ── Reviews (con schema JSON-LD AggregateRating) ── */}
+        <ProductReviews product={product} />
+
         {/* ── Related products ── */}
         {related.length > 0 && (
           <ProductGrid products={related} title={`Más productos de ${product.category}`} />
         )}
 
-        {/* ── Final CTA sticky mobile ── */}
-        {product.stock > 0 && (
-          <div className="fixed bottom-0 left-0 right-0 md:hidden bg-white border-t border-gray-200 p-3 z-40 shadow-lg">
-            <div className="flex gap-3 max-w-sm mx-auto">
-              <BuyButton product={product} className="flex-1 text-sm py-2.5" />
-              <WompiButton product={product} className="flex-1 text-sm py-2.5" />
-            </div>
-          </div>
-        )}
+        {/* ── Sticky Buy Bar mobile (reemplaza el anterior fijo) ── */}
+        {product.stock > 0 && <StickyBuyBar product={product} />}
       </div>
     </>
   )

@@ -29,3 +29,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# temp scripts
+*.bat
+# planning docs (local only)
+PLAN_ESCALAMIENTO_L99.md
+CHECKLIST_LANZAMIENTO.md
+# next config legacy
+next.config.ts
+.claude/

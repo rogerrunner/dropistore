@@ -6,6 +6,8 @@ import Footer from '@/components/Footer'
 import GoogleAnalytics from '@/components/pixels/GoogleAnalytics'
 import MetaPixel from '@/components/pixels/MetaPixel'
 import TikTokPixel from '@/components/pixels/TikTokPixel'
+import WhatsAppFloat from '@/components/WhatsAppFloat'
+import ExitIntentPopup from '@/components/ExitIntentPopup'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -40,6 +42,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main className="min-h-screen">{children}</main>
         <Footer />
+        {/* Componentes globales de conversión */}
+        <WhatsAppFloat />
+        <ExitIntentPopup />
       </body>
     </html>
   )

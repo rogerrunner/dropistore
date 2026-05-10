@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "version": "1.0",
+    "updated": "2026-05-10",
+    "methodology": "Score 0-100: viralidad TikTok 30% + tendencia 25% + margen 20% + buscabilidad 15% + diferenciacion 10%",
+    "source": "Kalodata x Dropi ranking cruzado Mayo 2026"
+  },
+  "featured_categories": [
+    {
+      "id": "fajas",
+      "name": "Fajas Colombianas",
+      "slug_keywords": ["faja", "shapewear", "faja postparto", "faja reductora"],
+      "score": 94,
+      "priority": 1,
+      "trending": true,
+      "notes": "Colombia origen mundial fajas. YIANNA +35.2% TikTok Shop. Alta conversión texto 'fajas colombianas son las mejores'"
+    },
+    {
+      "id": "protector-solar",
+      "name": "Protector Solar / Skincare",
+      "slug_keywords": ["protector solar", "spf", "skincare", "serum", "vitamina c"],
+      "score": 89,
+      "priority": 2,
+      "trending": true,
+      "notes": "Dr.Melaxin +16.3% Kalodata. Alta búsqueda 'protector solar piel morena Colombia'. K-Beauty en auge"
+    },
+    {
+      "id": "minoxidil",
+      "name": "Minoxidil / Crecimiento Barba",
+      "slug_keywords": ["minoxidil", "barba", "crecimiento capilar"],
+      "score": 88,
+      "priority": 3,
+      "trending": true,
+      "notes": "#minoxidil #barba top hashtags TikTok español. Hombres 18-35 alta intención compra"
+    },
+    {
+      "id": "colageno",
+      "name": "Colágeno / Suplementos Belleza",
+      "slug_keywords": ["colageno", "colágeno hidrolizado", "suplemento", "proteina"],
+      "score": 86,
+      "priority": 4,
+      "trending": true,
+      "notes": "Margen Dropi 25-34%. Alta búsqueda femenina 25-45. Verificar INVIMA obligatorio"
+    },
+    {
+      "id": "cepillo-secador",
+      "name": "Cepillo Secador / Herramientas Cabello",
+      "slug_keywords": ["cepillo secador", "rizador", "plancha", "volumizador"],
+      "score": 82,
+      "priority": 5,
+      "trending": true,
+      "notes": "Wavytalk +13.6% Kalodata. Demo tiempo real = video viral garantizado"
+    },
+    {
+      "id": "ventilador",
+      "name": "Ventilador / Climatización",
+      "slug_keywords": ["ventilador", "ventilador torre", "aire"],
+      "score": 78,
+      "priority": 6,
+      "trending": false,
+      "notes": "Pedestal Fan +29.9% Kalodata US. Estacional jun-ago. Ciudades cálidas Colombia"
+    },
+    {
+      "id": "acne-skincare",
+      "name": "Skincare Anti-Acné",
+      "slug_keywords": ["acne", "manchas", "niacinamida", "retinol"],
+      "score": 77,
+      "priority": 7,
+      "trending": true,
+      "notes": "Alta búsqueda 'cómo quitar manchas cara Colombia'. Audiencia joven 16-28"
+    },
+    {
+      "id": "organizadores",
+      "name": "Organización Hogar",
+      "slug_keywords": ["organizador", "almacenamiento", "cocina", "baño"],
+      "score": 72,
+      "priority": 8,
+      "trending": false,
+      "notes": "Evergreen. Video 'transformé mi cocina' alta tasa engagement"
+    }
+  ],
+  "score_formula": {
+    "viralidad_tiktok": { "weight": 0.30, "description": "Videos en español con >100k vistas" },
+    "tendencia_creciente": { "weight": 0.25, "description": "% crecimiento ventas Kalodata 4 semanas" },
+    "margen_bruto": { "weight": 0.20, "description": "(Precio venta - costo Dropi) / Precio venta" },
+    "buscabilidad": { "weight": 0.15, "description": "Volumen búsqueda Google Colombia" },
+    "diferenciacion": { "weight": 0.10, "description": "Pocos competidores en Colombia" }
+  }
+}
